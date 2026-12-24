@@ -139,4 +139,7 @@ udp://tracker3.itzmx.com:6961/announce
 udp://tracker4.itzmx.com:2710/announce
 udp://whybother.torrentonline.cc:42069/announce
 wss://tracker.openwebtorrent.com:443/announce
+udp://tracker.bluefrog.pw:2710/announce
+udp://edgev.duckdns.org:6969/announce
+https://edgev.duckdns.org:443/announce
 http://tr.highstar.shop:80/announce
