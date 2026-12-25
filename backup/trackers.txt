@@ -141,4 +141,5 @@ udp://tracker4.itzmx.com:2710/announce
 udp://whybother.torrentonline.cc:42069/announce
 udp://www.2600.com:6969/announce
 wss://tracker.openwebtorrent.com:443/announce
+https://edgev.duckdns.org:443/announce
 http://tr.highstar.shop:80/announce
