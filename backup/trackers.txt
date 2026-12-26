@@ -139,5 +139,6 @@ udp://tracker4.itzmx.com:2710/announce
 udp://whybother.torrentonline.cc:42069/announce
 wss://tracker.openwebtorrent.com:443/announce
 http://tracker.bittor.pw:1337/announce
+udp://tr.btube3.com:2010/announce
 https://edgev.duckdns.org:443/announce
 http://tr.highstar.shop:80/announce
